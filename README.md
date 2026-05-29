@@ -8,14 +8,7 @@
 <summary><b>Languages</b></summary>
 <br />
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+<img src="https://skillicons.dev/icons?i=js,typescript,golang,ruby,python,html,css" /> <br /><br />
 
 </details>
 
@@ -23,11 +16,7 @@
 <summary><b>Frameworks & Libraries</b></summary>
 <br />
 
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![MUI](https://img.shields.io/badge/MUI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
+<img src="https://skillicons.dev/icons?i=react,next,nodejs,vite,vitest,jest,tailwind,mui,rails" /> <br /><br />
 
 </details>
 
@@ -35,14 +24,7 @@
 <summary><b>Infrastructure & Tools</b></summary>
 <br />
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,gcp,aws,postgres,graphql,supabase,vscode" /> <br /><br />
 
 </details>
 
@@ -60,10 +42,10 @@
 </p>
 
 <p align="center">
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tomo-local&theme=calm" alt="Profile details" />
+  <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tomo-local&theme=react" alt="Profile details" />
 </p>
 
 <p align="center">
-  <img height="170" src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tomo-local&theme=calm" alt="Top Languages by Commit" />
-  <img height="170" src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=tomo-local&theme=calm&utcOffset=8" alt="Productive time" />
+  <img height="170" src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tomo-local&theme=react" alt="Top Languages by Commit" />
+  <img height="170" src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=tomo-local&theme=react&utcOffset=8" alt="Productive time" />
 </p>
